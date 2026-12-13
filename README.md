@@ -1,5 +1,11 @@
 # Ember Tide — a dawn fishing game
 
+![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/lisaibo666/ember-tide-fishing/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/lisaibo666/ember-tide-fishing/reward.svg)
+
+Competition: https://make.fun/bounty/best-fishing-game-20261213-1200
+
 An original, complete fishing game that plays offline in a desktop browser
 from its own static files. Built for the make.fun fishing-game bounty:
 https://make.fun/bounty/best-fishing-game-20261213-1200
